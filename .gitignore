@@ -1,0 +1,5 @@
+node_modules/
+.env
+database/findit.sqlite
+uploads/*
+!uploads/.gitkeep
